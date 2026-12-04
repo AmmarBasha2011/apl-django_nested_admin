@@ -1,0 +1,20 @@
+{
+  "name": "django_nested_admin",
+  "package": "django-nested-admin",
+  "version": "1.0.0",
+  "title": "مكتبة django_nested_admin — مكتبة nested_admin للغة APL للغة APL",
+  "description": "مكتبة nested_admin للغة APL. كلمات عربية للغة APL تلف حزمة nested_admin.",
+  "entry": "django_nested_admin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-nested-admin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_nested_admin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_nested_admin"
+}

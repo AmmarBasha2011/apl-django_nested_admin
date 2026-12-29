@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة django_nested_admin للغة APL
 
 مكتبة nested_admin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nested_admin`.
